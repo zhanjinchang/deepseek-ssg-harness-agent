@@ -1,0 +1,32 @@
+{
+  "automationId": "deepseek-harness",
+  "checkedAt": "2026-08-19T09:10:49.3858192+08:00",
+  "targetRepository": "https://github.com/zhanjinchang/deepseek-ssg-harness-agent",
+  "upstreamRepository": "https://github.com/deepseek-ai/deepseek-harness",
+  "upstreamDefaultBranch": "master",
+  "upstreamDefaultBranchHead": "99f6f02fecdb7dff40c3fbc9470f5907c29f74ca",
+  "upstreamLatestTag": "dsh-v0.1.0-rc.7",
+  "upstreamLatestRelease": {
+    "tagName": "dsh-v0.1.0-rc.7",
+    "name": "v0.1.0-rc.7",
+    "publishedAt": "2026-08-17T12:01:58Z",
+    "url": "https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.1.0-rc.7",
+    "prerelease": true
+  },
+  "originBaseBranch": "main",
+  "originBaseHead": "f5f45829e4aa02c9f63237e46617d7e8f3837b6e",
+  "syncBranch": "codex/sync-deepseek-harness-20260819-0303",
+  "status": "resolved-locally-pending-push",
+  "resolution": "Resolved 483 add/add conflicts by taking the upstream side for all conflicted files, per user instruction to overwrite directly.",
+  "validation": {
+    "passed": [
+      "git diff --cached --check",
+      "parsed 248 tracked package.json files with node"
+    ],
+    "incomplete": [
+      "pnpm run verify-package-paths was retried with CI=true and passed the non-TTY purge prompt, but was interrupted after several minutes with no further output"
+    ]
+  },
+  "failureReason": null,
+  "pullRequest": null
+}
